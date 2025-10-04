@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "brand": "Aquafina",
+    "capacity": "500ml",
+    "material": "Plastic",
+    "color": "Transparent Blue",
+    "weight": 12,
+    "price": 20,
+    "reusable": false,
+    "isHot": false,
+    "isCool": true
+  },
+  {
+    "id": 2,
+    "brand": "Nestlé Pure Life",
+    "capacity": "1L",
+    "material": "Plastic",
+    "color": "Transparent",
+    "weight": 20,
+    "price": 35,
+    "reusable": false,
+    "isHot": false,
+    "isCool": true
+  },
+  {
+    "id": 3,
+    "brand": "Hydro Flask",
+    "capacity": "750ml",
+    "material": "Stainless Steel",
+    "color": "Black",
+    "weight": 320,
+    "price": 2500,
+    "reusable": true,
+    "isHot": true,
+    "isCool": true
+  },
+  {
+    "id": 4,
+    "brand": "Klean Kanteen",
+    "capacity": "600ml",
+    "material": "Aluminum",
+    "color": "Silver",
+    "weight": 280,
+    "price": 1800,
+    "reusable": true,
+    "isHot": true,
+    "isCool": true
+  },
+  {
+    "id": 5,
+    "brand": "S’well",
+    "capacity": "500ml",
+    "material": "Stainless Steel",
+    "color": "White Marble",
+    "weight": 290,
+    "price": 3000,
+    "reusable": true,
+    "isHot": true,
+    "isCool": true
+  }
+]
